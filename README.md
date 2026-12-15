@@ -1,4 +1,15 @@
-# ElectroSales Analytics: Data-Driven Retail Performance Dashboard  
+# Electronics retail · Revenue by market and product
+
+This single-page Power BI report connects revenue to products, salespeople and shipping regions. Select a region first, then compare the leading products with the customers behind those sales.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [Electronic Sales Dashboard.pbix](./Electronic%20Sales%20Dashboard.pbix)
+- [Electronic sales.JPG](./Electronic%20sales.JPG)
+
+Download the PBIX file and open it in Power BI Desktop. Explore the saved report before refreshing. Refreshing may require local data paths.
 
 ![Electronic sales](https://github.com/user-attachments/assets/1d03a5ee-beb1-4043-a2db-7852f4842d46)
 
@@ -147,29 +158,15 @@ GROUP BY FORMAT(sale_date, 'yyyy-MM');
 
 ---
 
-##  Repository Structure
-```
-📂 Electronics-Sales-Analysis-Dashboard
-├── 📊 ElectroSales_Dashboard.pbix      — Interactive Power BI dashboard
-├── 📄 SalesData.csv                    — Simulated electronics sales dataset
-├── 🖼️  Electronics Sales Dashboard.jpg  — Dashboard preview screenshot
-└── 📄 README.md                        — Project documentation
-```
-
----
-
 ##  About
 
 **Khurram Naveed** — Data Analyst specializing in Power BI, SQL, and business intelligence.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/khurramnaveed3233)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/Khurramnaveed3233)
-[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:khurramnaveed4545@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/khurram-naveed-0083851aa)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/khurraminsights)
+[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:khurramnaveeddddd@gmail.com)
 
 ---
 
->  *This project demonstrates end-to-end Power BI dashboard development — from raw data modeling to executive-ready visual storytelling — proving that structured analytics can transform retail data into direct revenue and operational decisions.*
 
 ---
-
-⭐ *If you are a recruiter or hiring manager — I am actively seeking Data Analyst and Business Intelligence roles. Let's connect!*
