@@ -1,172 +1,45 @@
-# Electronics retail · Revenue by market and product
+# Electronics Retail Sales Analytics | Power BI
 
-This single-page Power BI report connects revenue to products, salespeople and shipping regions. Select a region first, then compare the leading products with the customers behind those sales.
+**Business question:** Which salespeople, customers, regions and payment categories contribute recorded revenue, and how does it vary across months?
 
-[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+This portfolio dashboard presents an illustrative electronics retail scenario on one interactive report page. It demonstrates business reporting, revenue segmentation and dashboard interpretation.
 
-## Project files
+![Electronics sales dashboard](./Electronic%20sales.JPG)
 
-- [Electronic Sales Dashboard.pbix](./Electronic%20Sales%20Dashboard.pbix)
-- [Electronic sales.JPG](./Electronic%20sales.JPG)
+[Alternate saved preview](https://github.com/user-attachments/assets/1d03a5ee-beb1-4043-a2db-7852f4842d46)
 
-Download the PBIX file and open it in Power BI Desktop. Explore the saved report before refreshing. Refreshing may require local data paths.
+## Report files
 
-![Electronic sales](https://github.com/user-attachments/assets/1d03a5ee-beb1-4043-a2db-7852f4842d46)
+- [Power BI Desktop report (.pbix)](./Electronic%20Sales%20Dashboard.pbix)
+- [Dashboard screenshot (.jpg)](./Electronic%20sales.JPG)
 
-> **Role:** Data Analyst | **Tools:** Power BI · DAX · Power Query · Excel | **Domain:** Retail · Electronics · Sales Analytics
+Open the PBIX in Power BI Desktop; review the saved report before refreshing. The original source rows are not separately included and refresh may require the original data path.
 
----
+## Reporting design
 
-##  Project Overview
+The saved layout aggregates orders.Revenue and segments that measure by order month, salesperson, customer, region, payment type and revenue bands. Category and shipping-city slicers support focused comparisons.
 
-Built an **end-to-end Power BI sales analytics dashboard** for a fictional electronics retailer — transforming raw transactional data into executive-ready insights. The dashboard provides leadership with complete visibility into **revenue trends, top-performing salespeople, high-value customers, regional performance, and payment behavior** — all on a single interactive page.
+| Visual | Decision question |
+| --- | --- |
+| Monthly revenue | Which reported months are stronger or weaker? |
+| Salesperson and customer bars | Where is revenue concentrated? |
+| Regional breakdown | Which areas warrant closer comparison? |
+| Payment-type donut | How is recorded revenue distributed by payment method? |
+| Revenue bands | How much revenue falls in each band? |
 
----
+## Preview-based observations
 
-##  Business Problem
+The saved screenshot shows December at approximately 67K revenue and February at 20K. The North region shows approximately 142K; credit cards account for 259K or about 60% of revenue in the displayed payment breakdown. These are rounded screenshot values, not independently reconciled database results. The payment share is based on revenue, not the number of payments.
 
-Retail leadership lacked a centralized analytics solution to answer critical business questions:
+The preview also displays three headline labels for products, categories and shipping states. The saved layout references Min(Product Name), Min(Category) and Min(Ship State), so verify card aggregation and filters before treating these values as distinct counts. The report layout does not establish a measured growth rate, profitability or causal promotional effect.
 
-- **When do sales peak and dip** — and how should campaigns align with these patterns?
-- **Who are the top salespeople** — and who needs support or incentivization?
-- **Which customers drive the most revenue** — and how do we retain them?
-- **Which regions underperform** — and where should we invest to grow?
-- **What payment methods do customers prefer** — and how do we optimize checkout experience?
+## Analytical next steps
 
----
+- Check row grain and revenue definitions; reconcile revenue totals across breakdowns.
+- Confirm one year or a like-for-like period when comparing month totals.
+- Use distinct-count measures for product, category and shipping state if those KPIs are intended to measure counts.
+- Compare order frequency, margin and returns separately before recommending investment or customer retention action.
 
-## 📊 Key KPIs & Metrics
+No affiliation with an electronics retailer or quantified business impact is claimed.
 
-| Metric | Value |
-|---|---|
-| Peak Revenue Month | December — $67K |
-| Second Peak Month | June — $56K |
-| Lowest Revenue Month | February — $20K |
-| Top Salesperson | Nancy Freehafer — $104K |
-| Top Customer | Cust-D — $67K |
-| Best Region | North — $142K |
-| Credit Card Payments | $259K (60% of all transactions) |
-
----
-
-##  Key Findings
-
-### Revenue by Month
-| Period | Revenue | Insight |
-|---|---|---|
-| December | $67K — Peak | Year-end spending surge |
-| June | $56K — Peak | Mid-year promotional lift |
-| February | $20K — Low | Weakest month — promotional opportunity |
-| April | $21K — Low | Second weakest — needs targeted campaign |
-
-### Revenue by Salesperson
-| Salesperson | Revenue | Rank |
-|---|---|---|
-| Nancy Freehafer | $104K | 🥇 #1 |
-| Anne Larsen | $94K | 🥈 #2 |
-| Andrew Cencini | $67K | 🥉 #3 |
-
-- **Top 3 salespeople drive the majority of total revenue** — clear case for incentive programs and script replication
-
-### Revenue by Customer
-| Customer | Revenue |
-|---|---|
-| Cust-D | $67K |
-| Cust-H | $50K |
-| Cust-BB | $44K |
-
-- High-value customers are concentrated — **retention programs targeting top 3 clients** can significantly protect revenue
-
-### Revenue by Region
-| Region | Revenue | Status |
-|---|---|---|
-| North | $142K | ✅ Best performer |
-| East | $108K | ✅ Strong |
-| South | $94K | ⚠️ Growth potential |
-| West | $91K | ⚠️ Needs investment |
-
-### Revenue by Payment Type
-| Payment Method | Revenue | Share |
-|---|---|---|
-| Credit Card | $259K | 60% |
-| Check | $129K | 30% |
-| Cash | $47K | 11% |
-
-- Credit cards dominate — **improving digital payment experience** can capture remaining cash/check customers
-
----
-
-##  Strategic Recommendations
-
-| Area | Recommendation |
-|---|---|
-| Seasonal Campaigns | Launch promotions in February and April to lift low-revenue months |
-| Inventory Planning | Stock up for December and June peak periods |
-| Sales Team | Incentivize top performers and replicate Nancy's approach across the team |
-| Customer Retention | Create VIP programs for Cust-D, Cust-H, and Cust-BB |
-| Regional Investment | Increase marketing spend in South and West regions |
-| Payments | Streamline digital payment experience to convert cash and check users |
-| Reporting | Use this dashboard as a **recurring monthly sales health check** |
-
----
-
-##  Technical Approach
-
-### Power BI
-- **Star schema** data model — Customer, Sales, Product, and Region tables connected via keys
-- **DAX measures** for monthly revenue, MoM growth, top N salesperson ranking, and payment share
-- **Revenue binning** — transactions grouped into size buckets for distribution analysis
-- **Interactive slicers** for month, region, salesperson, and payment type
-- **Single-page executive dashboard** designed for leadership readability
-- **KPI cards** for instant visibility into top-line metrics
-
-### Power Query
-- ETL pipeline for data cleaning, transformation, and normalization
-- Null handling, data type standardization, and date dimension creation
-- Customer and salesperson ID mapping for relationship building
-
-### SQL Logic Applied (Simulated)
-```sql
--- Top Salespeople by Revenue
-SELECT
-    salesperson_name,
-    SUM(revenue) AS total_revenue,
-    RANK() OVER (ORDER BY SUM(revenue) DESC) AS sales_rank
-FROM sales
-GROUP BY salesperson_name;
-
--- Monthly Revenue Trend
-SELECT
-    FORMAT(sale_date, 'yyyy-MM') AS month,
-    SUM(revenue) AS monthly_revenue,
-    LAG(SUM(revenue)) OVER (ORDER BY FORMAT(sale_date, 'yyyy-MM')) AS prev_month,
-    SUM(revenue) - LAG(SUM(revenue)) OVER (ORDER BY FORMAT(sale_date, 'yyyy-MM')) AS MoM_change
-FROM sales
-GROUP BY FORMAT(sale_date, 'yyyy-MM');
-```
-
----
-
-##  Challenges Faced & Solutions
-
-| Challenge | Solution |
-|---|---|
-| Data Modeling from scratch | Built star schema with proper relationships in Power BI |
-| DAX Complexity | Created accurate KPIs for bins, Top N filtering, and trend logic |
-| Visual Clarity | Simplified overcrowded visuals for executive-level readability |
-| Simulated Data | Designed realistic business scenarios from a fictional dataset |
-
----
-
-##  About
-
-**Khurram Naveed** — Data Analyst specializing in Power BI, SQL, and business intelligence.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/khurram-naveed-0083851aa)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/khurraminsights)
-[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:khurramnaveeddddd@gmail.com)
-
----
-
-
----
+**Khurram Naveed** · [Portfolio](https://khurraminsights.github.io/Portfolio-/) · [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/)
